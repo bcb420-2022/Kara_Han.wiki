@@ -1,5 +1,5 @@
 # Objective
-* Setting up the repository and Student Wiki while getting familiar with writing journal entries and using docker
+* Setting up the repository and Student Wiki while getting familiar with writing journal entries and using Docker
 
 # Duration
 * Estimated Duration: 1 hour
