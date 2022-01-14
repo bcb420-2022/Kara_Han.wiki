@@ -1,3 +1,2 @@
 # Course Journal
-1. [[Wiki set up]]
-2. [[Account set up]]
+1. [[Account set up]]
