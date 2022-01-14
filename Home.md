@@ -1,4 +1,3 @@
-__TOC__
 ## About Me
 * Kara Han 
 * 4th-year Bioinformatics & Computational Biology student
@@ -8,6 +7,4 @@ __TOC__
 1. [[Account set up]]
 
 ## Insights!
-
-
 
