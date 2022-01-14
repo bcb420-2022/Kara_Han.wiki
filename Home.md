@@ -1,1 +1,4 @@
-Welcome to the Kara_Han wiki!
+# About
+* Kara Han 
+* 4th-year Bioinformatics & Computational Biology student
+* kara.han@mail.utoronto.ca
