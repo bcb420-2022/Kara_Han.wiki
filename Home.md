@@ -1,6 +1,12 @@
+# About Me
 * Kara Han 
 * 4th-year Bioinformatics & Computational Biology student
 * kara.han@mail.utoronto.ca
+
+# Course Journal
+1. [[Account set up]]
+
+# Insights!
 
 
 
