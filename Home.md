@@ -4,7 +4,7 @@
 * kara.han@mail.utoronto.ca
 
 ## Course Journal
-1. [[Account set up]]
+1. [[Account Set Up]]
 
 ## Insights!
 
