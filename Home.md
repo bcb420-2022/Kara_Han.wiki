@@ -5,6 +5,7 @@
 
 ## Course Journal
 1. [[Account set up]]
+2. [[Assignment 1]]
 
 ## Insights!
 
