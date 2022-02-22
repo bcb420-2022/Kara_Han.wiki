@@ -14,19 +14,19 @@
 
 2. Clean the data and map it to HUGO symbols in an R Notebook. The sub-steps are:
 * Use the GEOquery Bioconductor package to download the data.
-** Figure out a way to download the dataset only when necessary instead of re-downloading it every time the Notebook is run.
-** The sample code can be found in the RPR-GEO2R learning unit.
+  + Figure out a way to download the dataset only when necessary instead of re-downloading it every time the Notebook is run.
+  + The sample code can be found in the RPR-GEO2R learning unit.
 * Compute the overview statistics to assess the quality of your data for both control and test conditions.
 * Map rows in the dataset to HUGO gene symbols. 
-** Need to figure out how to handle unmapped rows (e.g. outdated aliases of current symbols or deprecated ORFs).
-** Need to figure out what to do with rows that map to more than one symbol (e.g. the sequenced fragment was not unique, or the microarray spot hybridizes to more than one gene).
-** Need to figure out what to do with multiple rows that map to the same symbol (e.g. splice variants or probes that are designed as internal controls). 
+  + Need to figure out how to handle unmapped rows (e.g. outdated aliases of current symbols or deprecated ORFs).
+  + Need to figure out what to do with rows that map to more than one symbol (e.g. the sequenced fragment was not unique, or the microarray spot hybridizes to more than one gene).
+  + Need to figure out what to do with multiple rows that map to the same symbol (e.g. splice variants or probes that are designed as internal controls). 
 * Remove the outliers: if one has well-founded reasons to believe a measurement error has occurred, the measurement should be discarded. 
 
 3. Apply Normalization.
 * Choose a normalization method to normalize your data:
-** Which normalization method did you use? Why?
-** Include plots to demonstrate your pre- and post-normalization data.
+  + Which normalization method did you use? Why?
+  + Include plots to demonstrate your pre- and post-normalization data.
 * The final result of your Notebook should be a data frame where all rows have a unique HUGO symbol and the HUGO symbols are used as row names of the data frame.
 * Do not upload this data to GitHub.
 * If your Notebook does not produce a dataset according to the above specifications, document this in your Notebook and journal.
@@ -43,13 +43,13 @@
 
 5. Hand in the assignment.
 * R Notebook
-** Explanations of each step and the code chunks should both be present.
-** Address the questions in the Interpretation section. 
-** Make sure that all additional packages NOT in the base docker image are checked for and installed if needed. 
-* Knit your R Notebook to html.
-** Submit the HTML Notebook to Quercus.
-** Create a link to the HTML Notebook on the ReadMe of your repository. 
-** Add the link to the Student Wiki. 
+  + Explanations of each step and the code chunks should both be present.
+  + Address the questions in the Interpretation section. 
+  + Make sure that all additional packages NOT in the base docker image are checked for and installed if needed. 
+* Knit your R Notebook to HTML.
+  + Submit the HTML Notebook to Quercus.
+  + Create a link to the HTML Notebook on the ReadMe of your repository. 
+  + Add the link to the Student Wiki. 
 
 # Results
 1. Select an expression dataset from GEO.
