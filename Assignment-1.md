@@ -6,9 +6,54 @@
 * Actual Duration:  hour
 
 # Procedure
-1. Select an expression dataset from GEO.
+1. Select an expression dataset from GEO and claim it on the dataset signup page. The requirements are:
+* A dataset of native, healthy human cells or tissue.
+* Choose an interesting experiment where expression response to the environmental conditions must reflect some biological property (ideally a physiological response of some sort).
+* The coverage of the dataset is as complete as possible.
+* Choose high-quality experiments where biological replicates are present, mature experimental platforms are used, and the dataset is recent.
+
+2. Clean the data and map it to HUGO symbols in an R Notebook. The sub-steps are:
+* Use the GEOquery Bioconductor package to download the data.
+** Figure out a way to download the dataset only when necessary instead of re-downloading it every time the Notebook is run.
+** The sample code can be found in the RPR-GEO2R learning unit.
+* Compute the overview statistics to assess the quality of your data for both control and test conditions.
+* Map rows in the dataset to HUGO gene symbols. 
+** Need to figure out how to handle unmapped rows (e.g. outdated aliases of current symbols or deprecated ORFs).
+** Need to figure out what to do with rows that map to more than one symbol (e.g. the sequenced fragment was not unique, or the microarray spot hybridizes to more than one gene).
+** Need to figure out what to do with multiple rows that map to the same symbol (e.g. splice variants or probes that are designed as internal controls). 
+* Remove the outliers: if one has well-founded reasons to believe a measurement error has occurred, the measurement should be discarded. 
+
+3. Apply Normalization.
+* Choose a normalization method to normalize your data:
+** Which normalization method did you use? Why?
+** Include plots to demonstrate your pre- and post-normalization data.
+* The final result of your Notebook should be a data frame where all rows have a unique HUGO symbol and the HUGO symbols are used as row names of the data frame.
+* Do not upload this data to GitHub.
+* If your Notebook does not produce a dataset according to the above specifications, document this in your Notebook and journal.
+* Make sure your Notebook contains the complete workflow, is fully commented and contains all essential elements.
+
+4. Interpret and document. Answer the following questions:
+* What are the control and test conditions of the dataset?
+* Why is the dataset of interest to you?
+* Were there expression values that were not unique for specific genes? How did you handle these?
+* Were there expression values that could not be mapped to current HUGO symbols?
+* How many outliers were removed?
+* How did you handle replicates?
+* What is the final coverage of your dataset?
+
+5. Hand in the assignment.
+* R Notebook
+** Explanations of each step and the code chunks should both be present.
+** Address the questions in the Interpretation section. 
+** Make sure that all additional packages NOT in the base docker image are checked for and installed if needed. 
+* Knit your R Notebook to html.
+** Submit the HTML Notebook to Quercus.
+** Create a link to the HTML Notebook on the ReadMe of your repository. 
+** Add the link to the Student Wiki. 
 
 # Results
+1. Select an expression dataset from GEO.
+The dataset I've chosen is titled: RNA-sequencing analysis of effect of miR-155 overexpression in human CD14+ monocytes (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166605). This dataset has been approved by Prof. Isserlin.
 
 # Conclusion and Outlook
 
