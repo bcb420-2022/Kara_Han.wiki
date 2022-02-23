@@ -60,7 +60,8 @@
 
 2. Clean the data and map it to HUGO symbols in an R Notebook.
 * First, I ran the docker and created an R Notebook for A1.
-* Extracted raw counts from GEO and cleaned the data by filtering out genes that have less than one read per million (CPM) in n of the samples, where n is the size of the smallest group of replicates. For my dataset, there are 5 samples in each group (miR-155 and negative control), so we set n=5. 
+* Extracted raw counts from GEO. A way to download the dataset only when necessary instead of re-downloading it every time the Notebook is run is to check whether the directory containing the GEO data is present: if not, extract it from GEO.
+* Cleaned the data by filtering out genes that have less than one read per million (CPM) in n of the samples, where n is the size of the smallest group of replicates. For my dataset, there are 5 samples in each group (miR-155 and negative control), so we set n=5. 
 
 3. Apply Normalization.
 
