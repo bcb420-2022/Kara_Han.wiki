@@ -12,22 +12,22 @@
 * The coverage of the dataset is as complete as possible.
 * Choose high-quality experiments where biological replicates are present, mature experimental platforms are used, and the dataset is recent.
 
-2. Clean the data and map it to HUGO symbols in an R Notebook. The sub-steps are:
+2. Clean and normalize the data. The sub-steps are:
 * Use the GEOquery Bioconductor package to download the data.
   + Figure out a way to download the dataset only when necessary instead of re-downloading it every time the Notebook is run.
   + The sample code can be found in the RPR-GEO2R learning unit.
 * Compute the overview statistics to assess the quality of your data for both control and test conditions.
-* Map rows in the dataset to HUGO gene symbols. 
-  + Need to figure out how to handle unmapped rows (e.g. outdated aliases of current symbols or deprecated ORFs).
-  + Need to figure out what to do with rows that map to more than one symbol (e.g. the sequenced fragment was not unique, or the microarray spot hybridizes to more than one gene).
-  + Need to figure out what to do with multiple rows that map to the same symbol (e.g. splice variants or probes that are designed as internal controls). 
-* Remove the outliers: if one has well-founded reasons to believe a measurement error has occurred, the measurement should be discarded. 
-
-3. Apply Normalization.
 * Choose a normalization method to normalize your data:
   + Which normalization method did you use? Why?
   + Include plots to demonstrate your pre- and post-normalization data.
-* The final result of your Notebook should be a data frame where all rows have a unique HUGO symbol and the HUGO symbols are used as row names of the data frame.
+* Remove the outliers: if one has well-founded reasons to believe a measurement error has occurred, the measurement should be discarded. 
+
+3. Map the Ensembl gene IDs to HGNC symbols.
+* Map rows in the dataset to HGNC gene symbols. 
+  + Need to figure out how to handle unmapped rows (e.g. outdated aliases of current symbols or deprecated ORFs).
+  + Need to figure out what to do with rows that map to more than one symbol (e.g. the sequenced fragment was not unique, or the microarray spot hybridizes to more than one gene).
+  + Need to figure out what to do with multiple rows that map to the same symbol (e.g. splice variants or probes that are designed as internal controls). 
+* The final result of your Notebook should be a data frame where all rows have a unique HGNC symbol and the HGNC symbols are used as row names of the data frame.
 * Do not upload this data to GitHub.
 * If your Notebook does not produce a dataset according to the above specifications, document this in your Notebook and journal.
 * Make sure your Notebook contains the complete workflow, is fully commented and contains all essential elements.
@@ -58,12 +58,11 @@
 * Link: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166605)
 * Summary: This study investigates two groups, miR-155 and negative control, to understand the effect of miR-155 overexpression in human CD14+ monocytes.
 
-2. Clean the data and map it to HUGO symbols in an R Notebook.
-* First, I ran the docker and created an R Notebook for A1.
-* Extracted raw counts from GEO. A way to download the dataset only when necessary instead of re-downloading it every time the Notebook is run is to check whether the directory containing the GEO data is present: if not, extract it from GEO.
-* Cleaned the data by filtering out genes that have less than one read per million (CPM) in n of the samples, where n is the size of the smallest group of replicates. For my dataset, there are 5 samples in each group (miR-155 and negative control), so we set n=5. 
+2. Clean and normalize the data.
+* A way to download the dataset only when necessary instead of re-downloading it every time the Notebook is run is to check whether the directory containing the GEO data is present: if not, extract it from GEO.
+* Removed genes with low counts: filtered out genes that have less than one read per million (CPM) in n of the samples, where n is the size of the smallest group of replicates. For my dataset, there are 5 samples in each group (miR-155 and negative control), so we set n=5. This also largely solved the duplicated gene issues. 
 
-3. Apply Normalization.
+3. Map the Ensembl gene IDs to HGNC symbols.
 
 
 # Conclusion and Outlook
