@@ -55,6 +55,10 @@
 1. Select an expression dataset from GEO.
 The dataset I've chosen is titled: RNA-sequencing analysis of effect of miR-155 overexpression in human CD14+ monocytes (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166605). This dataset has been approved by Prof. Isserlin.
 
+2. Clean the data and map it to HUGO symbols in an R Notebook.
+First, I ran the docker and created an R Notebook for A1. 
+
+
 # Conclusion and Outlook
 
 # References
