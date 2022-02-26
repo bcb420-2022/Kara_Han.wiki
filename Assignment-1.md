@@ -71,6 +71,14 @@
 an Ensembl version update issue. Therefore, I removed the row containing CCL3L1 and verified that the Ensembl IDs are unique to the HGNC symbols.
 * There are 25 out of 13003 genes that are missing HGNC symbols. This makes up only ~0.1% of the dataset, so I've decided to leave them as NAs for now and will refer back to the original data for genes if needed in the future.
 
+4. Interpret and document: The answers are documented in the R Notebook.
+
+5. Hand in the assignment.
+
+* Submitted my HTML notebook to Quercus.
+* Created a link to my HTML notebook on the readme of my repository.
+* Added the link to the student wiki.
+
 
 # Conclusion and Outlook
 
