@@ -68,3 +68,9 @@
 # Conclusion and Outlook
 
 # References
+
+* Isserlin, R. (2022). Lecture 4 - Data Exploration and Normalization. Quercus. https://q.utoronto.ca/courses/248455/files/19273570?module_item_id=3476594
+
+* Isserlin, R. (2022). Lecture 5 - Data Exploration and Identifier Mapping. Quercus. https://q.utoronto.ca/courses/248455/files/18120883?module_item_id=3463354
+
+* Kikapp. (2013). Find duplicate values in R. https://stackoverflow.com/questions/16905425/find-duplicate-values-in-r.
