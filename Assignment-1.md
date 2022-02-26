@@ -1,9 +1,11 @@
 # Objective
 * Write an R Notebook that produces a clean, normalized dataset to be used in the remaining assignments.
 
+
 # Duration
 * Estimated Duration: 10 hours
 * Actual Duration: 10 hours
+
 
 # Procedure
 1. Select an expression dataset from GEO and claim it on the dataset signup page. The requirements are:
@@ -51,6 +53,7 @@
   + Create a link to the HTML Notebook on the ReadMe of your repository. 
   + Add the link to the Student Wiki. 
 
+
 # Results
 1. Select an expression dataset from GEO.
 * GEO Accession Number: GSE166605
@@ -71,7 +74,9 @@ an Ensembl version update issue. Therefore, I removed the row containing CCL3L1 
 
 # Conclusion and Outlook
 
+The process of data cleaning took a lot longer than I anticipated. It involves many other sub-processes such as figuring out which normalization method to use and verification of the methods we use and the results we get. We can't simply make a decision 'just because' - it further impacts the rest of the analysis and even the entire project. So it's important to make strategic decisions along the way with a lot of thinking, researching and analysis. I also realized the importance of documenting your work as you do the analysis. I would be very confused if I didn't make any comments or document why I made one decision rather than the other. 
 
+I am looking forward to conducting differential expression analysis for Assignment 2 to learn more about the dataset and compare it to the original author's results. For Assignment 2, I want to learn about the steps involved in differential expression analysis and how to interpret the results and use them in Assignment 3 and future work. 
 
 
 # References
