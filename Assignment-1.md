@@ -2,8 +2,8 @@
 * Write an R Notebook that produces a clean, normalized dataset to be used in the remaining assignments.
 
 # Duration
-* Estimated Duration: 10 hour
-* Actual Duration:  hour
+* Estimated Duration: 10 hours
+* Actual Duration: 10 hours
 
 # Procedure
 1. Select an expression dataset from GEO and claim it on the dataset signup page. The requirements are:
@@ -61,11 +61,18 @@
 2. Clean and normalize the data.
 * A way to download the dataset only when necessary instead of re-downloading it every time the Notebook is run is to check whether the directory containing the GEO data is present: if not, extract it from GEO.
 * Removed genes with low counts: filtered out genes that have less than one read per million (CPM) in n of the samples, where n is the size of the smallest group of replicates. For my dataset, there are 5 samples in each group (miR-155 and negative control), so we set n=5. This also largely solved the duplicated gene issues. 
+* Next, I examined the data pre- and post-normalization. The box plots reflected the effect of normalization: the medians of each sample are adjusted and now fit the median line better. The density plots look almost exactly the same, but for both box and density plots, the post-normalization plot distributes in the same intervals with the same density center as the pre-normalization plot, suggesting correct use of normalization in this case.
 
 3. Map the Ensembl gene IDs to HGNC symbols.
+* The mapping resulted in a total of 13004 rows with only 13003 unique Ensembl gene IDs, suggesting that two rows have the same Ensembl ID. After examination, I found that the ID ENSG0000027608 got mapped to two different HGNC symbols: CCL3L3 and CCL3L1. To verify whether this is correct, I looked up the two gene symbols and found that CCL3L3 has ID ENSG00000276085.1, while CCL3L1 has ID ENSG00000277336.2. It seems like there might be a slight problem with mapping the gene symbols, possibly
+an Ensembl version update issue. Therefore, I removed the row containing CCL3L1 and verified that the Ensembl IDs are unique to the HGNC symbols.
+* There are 25 out of 13003 genes that are missing HGNC symbols. This makes up only ~0.1% of the dataset, so I've decided to leave them as NAs for now and will refer back to the original data for genes if needed in the future.
 
 
 # Conclusion and Outlook
+
+
+
 
 # References
 
