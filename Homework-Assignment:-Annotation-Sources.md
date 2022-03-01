@@ -14,22 +14,28 @@
 
 
 # Results
-1. What sort of data is it? What sort of information does it offer us?
+1. What sort of data is it? What sort of information does it offer us? 
+
 OMIM is a comprehensive database of human genes and genetic phenotypes and disorders. It collects information from various databases such as ENSEMBL, GeneCards, and Reactome to offer information on gene-phenotype relationships, gene structure and function, allelic variants, and more. 
 
 2. When and where was it published? Was it published?
+
 It was initiated as a publication by Dr. Victor A. McKusick's *Mendelian Inheritance in Man* (MIM) in the early 1960s. OMIM, as an online version, was first created in 1985 by the National Library of Medicine and the William H. Welch Medical Library at Johns Hopkins and made available on the internet in 1987. OMIM was developed for the World Wide Web by NCBI in 1995.
 
 3. Is this annotation set updated regularly or is it a static source?
+
 This annotation set is updated daily.
 
 4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+
 The data can be found on the OMIM website at https://omim.org/.
 
 5. How is the data formatted and released? Does it exist in some sort of standard file format?
+
 The data is formatted and released as separate tab-delimited .txt files, each providing different information for the genes such as gene symbols and genomic coordinates and inheritance: https://omim.org/downloads.
 
 6. What identifiers are associated with these annotations?
+
 The data provides MIM numbers with NCBI Gene IDs, Ensembl Gene IDs, and HGNC Approved Gene Symbols.
 
 # Conclusion
