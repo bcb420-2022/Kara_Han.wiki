@@ -43,4 +43,4 @@ The various gene annotation databases show a consistent and large amount of effo
 
 # References
 * Amberger J, Bocchini C, Hamosh A. A new face and new challenges for Online Mendelian Inheritance in Man (OMIM®). Hum Mutat. 2011 May;32(5):564-7. doi: 10.1002/humu.21466. Epub 2011 Apr 5. PMID: 21472891.
-* Online mendelian inheritance in man (OMIM). *OMIM*. (n.d.). Retrieved March 1, 2022, from https://omim.org/.
+* Online mendelian inheritance in man (OMIM). OMIM. (n.d.). Retrieved March 1, 2022, from https://omim.org/.
