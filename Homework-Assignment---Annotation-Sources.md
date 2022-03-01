@@ -36,4 +36,4 @@ The data provides MIM numbers with NCBI Gene IDs, Ensembl Gene IDs, and HGNC App
 The various gene annotation databases show a consistent and large amount of effort in genomics research. Gene annotations make our research process a lot easier by integrating multiple pieces of information from various sources into one. It's important to check how often the database is updated to stay on top of the information sources. 
 
 # References
-Online mendelian inheritance in man (OMIM). *OMIM*. (n.d.). Retrieved March 1, 2022, from https://omim.org/.
+* Online mendelian inheritance in man (OMIM). *OMIM*. (n.d.). Retrieved March 1, 2022, from https://omim.org/.
