@@ -9,7 +9,7 @@
 
 # Procedure
 1. Looked up 'gene database' on the search engine.
-2. Found [[https://omim.org/ OMIM]] (Online Mendelian Inheritance in Man) on the NCBI webpage.
+2. Found [https://omim.org/ OMIM] (Online Mendelian Inheritance in Man) on the NCBI webpage.
 
 # Results
 1. What sort of data is it? What sort of information does it offer us?
