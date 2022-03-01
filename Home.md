@@ -6,6 +6,7 @@
 ## Course Journal
 1. [[Account set up]]
 2. [[Assignment 1]]
+3. [[Homework Assignment - Annotation Sources]]
 
 ## Insights!
 
