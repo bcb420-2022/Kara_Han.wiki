@@ -11,7 +11,8 @@
 # Procedure
 1. Set the required settings (see below):
 <img width="851" alt="image" src="https://user-images.githubusercontent.com/92458614/157363130-9167078e-afe5-4f5a-8e50-c1d00d6a60d2.png">
-2. Run the query. <br>
+
+2. Run the query. 
 3. Change g:Profiler settings to limit the size of the returned genesets for Q4. Make sure the returned genesets are between 5 and 200 genes in size.
 
 # Results
