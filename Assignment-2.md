@@ -4,7 +4,6 @@ Use the normalized expression data from A1 and rank the genes according to diffe
 # Duration
 * Estimated Duration: 10 hours
 * Actual Duration:
-Sun 10pm - 
 
 # Procedure
 1. Run ```docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2022```.
