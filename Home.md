@@ -8,6 +8,7 @@
 2. [[Assignment 1]]
 3. [[Homework Assignment: Annotation Sources]]
 4. [[Homework Assignment: g:Profiler]]
+5. [[Assignment 2]]
 
 ## Insights!
 
