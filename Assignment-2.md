@@ -17,8 +17,23 @@ Use the normalized expression data from A1 and rank the genes according to diffe
 6. Choose a multiple hypothesis correction method and correct the p-values.
 7. Show the amount of differentially expressed genes using an MA plot or a Volcano plot and highlight genes of interest.
 8. Visualize your top hits using a heatmap. 
-9. Make sure all the figures have proper heading, labels, and a detailed figure legend. 
 
+## Thresholded Over-Representation Analysis
+9. Choose a method to run a thresholded gene set enrichment analysis with the significantly up-regulated and down-regulated set of genes.
+10. Choose annotation data. Record the version number.
+11. Run the analysis using the up-regulated set of genes.
+12. Run the analysis using the down-regulated set of genes.
+13. Compare the results to using the whole list (i.e. all differentially expressed genes together vs. the up-regulated and down-regulated differentially expressed genes separately).
+
+## Interpretation: Relating the results back to the initial data and question
+14. Find the conclusions or mechanism discussed in the original paper about the over-representation results.
+15. Find other publications to support some of my results. 
+16. Add references for publications and all the packages that I used.
+
+## Wrapping-up
+16. Make sure all the figures have proper heading, labels, and a detailed figure legend. 
+17. Make sure the R Notebook compiles.
+18. Make sure all the required datasets are uploaded to repo. 
 
 # Results
 
