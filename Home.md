@@ -9,6 +9,7 @@
 3. [[Homework Assignment: Annotation Sources]]
 4. [[Homework Assignment: g:Profiler]]
 5. [[Assignment 2]]
+6. [[Homework Assignment: GSEA]]
 
 ## Insights!
 
