@@ -10,6 +10,7 @@
 4. [[Homework Assignment: g:Profiler]]
 5. [[Assignment 2]]
 6. [[Homework Assignment: GSEA]]
+7. [[Assignment 3]]
 
 ## Insights!
 
