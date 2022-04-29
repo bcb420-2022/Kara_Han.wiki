@@ -13,7 +13,6 @@ Perform non-thresholded pathway analysis on the ranked data created in Assignmen
 
 
 # Results
-Need: bried intro with a summary of the normalization and scoring done in the first two assignments (assume they have not read your A1 and A2 reports). 
 
 
 # Conclusion and Outlook
